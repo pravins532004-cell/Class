@@ -1,0 +1,155 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio | Praveen krishna</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #e3fdfd;
+      color: #333;
+    }
+
+    /* Navbar */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 50px;
+      background: #fff;
+      position: sticky;
+      top: 0;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .logo {
+      font-size: 22px;
+      font-weight: bold;
+      color: #0c9463;
+      font-family: cursive;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+      margin: 0;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #0c9463;
+    }
+
+    /* Hero Section */
+    .hero {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 60px 100px;
+      min-height: 90vh;
+    }
+
+    .hero-text {
+      max-width: 500px;
+    }
+
+    .hero-text h1 {
+      font-size: 42px;
+      margin: 10px 0;
+    }
+
+    .hero-text h1 span {
+      color: #0c9463;
+    }
+
+    .hero-text p {
+      font-size: 18px;
+      margin: 20px 0;
+    }
+
+    .resume-btn {
+      display: inline-block;
+      padding: 10px 20px;
+      font-size: 16px;
+      color: #333;
+      border: 2px solid #333;
+      background: #fff;
+      text-decoration: none;
+      border-radius: 6px;
+      transition: all 0.3s ease;
+    }
+
+    .resume-btn:hover {
+      background: #0c9463;
+      color: #fff;
+      border-color: #0c9463;
+    }
+
+    /* Hero Image */
+    .hero img {
+      width: 400px;
+      max-width: 100%;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <div class="logo">Praveen krishna</div>
+    <ul>
+      <li><a href="#">About Me</a></li>
+      <li><a href="#">Projects</a></li>
+      <li><a href="#">Blogs</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-text">
+      <p>👋 Hi, my name is</p>
+      <h1><span>PRAVEEN KRISHNA</span></h1>
+      <p>I like to build <a href="#" style="color:#0c9463; text-decoration:none; font-weight:bold;">interactive</a> things for web</p>
+      <a href="#" class="resume-btn">Resume</a>
+    </div>
+    <div class="hero-img">
+      <img src="https://cdn-icons-png.flaticon.com/512/2920/2920277.png" alt="Laptop Illustration">
+    </div>
+  </section>
+  
+    <section class="section" id="about">
+      <h2>About Me</h2>
+      <p>
+        Experienced Full-Stack Developer specialized in the MERN stack. Passionate about creating scalable web apps and clean, efficient code.
+      </p>
+    </section>
+
+    <section class="section" id="skills">
+      <h2>Skills</h2>
+      <div class="skills" id="skillList"></div>
+    </section>
+    
+    <section class="section" id="projects">
+      <h2>Projects</h2>
+      <ul id="projectList"></ul>
+    </section>
+
+    <section class="section" id="education">
+      <h2>Education</h2>
+      <p><strong>Bachelor of Science in Computer Science</strong> — K . S . Rangasamy Collage of Arts and Science , Periyar University, 2025</p>
+    </section>
+    
+</body>
+</html>
+

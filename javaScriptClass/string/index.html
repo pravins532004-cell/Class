@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head> 
+<body>
+    <input type="text" id="num1">
+    <input type="text" id="num2">
+    <button onclick="sample()">click</button>
+    <h1 id="result"></h1>
+    
+    <script >
+      console.log("hello");
+      //dom => document object model
+      function sample(){
+      let x = document.getElementById("num1").value
+      let y = document.getElementById("num2").value
+      console.log(x,y);
+      console.log(Number(x)+Number(y));
+      document.getElementById("result").innerHTML= `the value is ${Number(x)+Number(y)}`
+      
+
+      }
+      
+    </script>
+    
+</body>
+</html>

@@ -1,0 +1,40 @@
+.parent{
+    background-color: aqua;
+    height:800px;
+    width:1000px;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap:40px;
+}
+.child{
+    background-color: rgb(189, 128, 128);
+    height:300px;
+    width:400px;
+    color: white;
+    text-align: center;
+    font-size: 40px;
+    border: 2px solid white;
+}
+.ChildAbsolute{
+    background-color: blue;
+position:absolute;
+right: 50px;
+bottom:50px;
+}
+.ChildRelative{
+      background-color: rgb(2, 50, 4);
+    position: relative;
+    left: 100px;
+    bottom:100px;
+    right:100px;    
+}
+.ChildFixed{
+      background-color: rgb(233, 112, 7);
+    position: fixed;
+    top: 150px;
+}
+.ChildSticky{
+      background-color: rgb(255, 0, 242);
+    position: sticky;
+     top:50px;
+}                                                                 

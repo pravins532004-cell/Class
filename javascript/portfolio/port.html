@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Brooklyn Gilbert - Developer Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    body::before {
+  content: "";
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1920&q=80') repeat-x center center / cover;
+  opacity: 0.15;
+  z-index: -1;
+  animation: slideBackground 60s linear infinite;
+  transition: opacity 0.3s ease;
+}        
+
+@keyframes slideBackground {
+  0% {
+    background-position: 0% center;
+  }
+  100% {
+    background-position: 200% center;
+  }
+}
+
+body.light::before {
+  opacity: 0.05;
+  filter: brightness(1.2);
+}
+
+    :root {
+      --bg-color: #121212;
+      --text-color: #eee;
+      --accent-color: #4caf50;
+      --header-bg: linear-gradient(90deg, #00b09b, #96c93d);
+    }
+
+    body.light {
+      --bg-color: #f9f9f9;
+      --text-color: #222;
+      --accent-color: #4caf50;
+      --header-bg: linear-gradient(90deg, #96c93d, #00b09b);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: var(--bg-color);
+      color: var(--text-color);
+      line-height: 1.6;
+      transition: background-color 0.3s ease, color 0.3s ease;
+      min-height: 100vh;
+    }
+
+    header {
+      background: var(--header-bg);
+      padding: 50px 20px;
+      text-align: center;
+      color: var(--text-color);
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.3rem;
+      font-weight: 600;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    h2 {
+      color: var(--accent-color);
+      border-bottom: 3px solid var(--accent-color);
+      display: inline-block;
+      margin-bottom: 15px;
+      padding-bottom: 5px;
+    }
+
+    .section {
+      margin-bottom: 50px;
+      opacity: 0;
+      transform: translateY(30px);
+      transition: all 0.7s ease-out;
+    }
+
+    .section.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .skills span {
+      display: inline-block;
+      background-color: var(--accent-color);
+      color: #222;
+      padding: 8px 14px;
+      margin: 5px 8px 5px 0;
+      border-radius: 6px;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    ul {
+      list-style: none;
+      padding-left: 0;
+    }
+
+    ul li {
+      background-color: rgba(255 255 255 / 0.1);
+      padding: 15px;
+      margin-bottom: 12px;
+      border-left: 6px solid var(--accent-color);
+      font-size: 1.05rem;
+    }
+
+    a {
+      color: var(--accent-color);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .top-buttons {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 30px;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .top-buttons button,
+    .top-buttons a {
+      background-color: var(--accent-color);
+      color: #222;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 6px;
+      font-weight: 700;
+      font-size: 1rem;
+      cursor: pointer;
+      text-align: center;
+      text-decoration: none;
+      transition: background-color 0.3s ease;
+      user-select: none;
+    }
+
+    .top-buttons button:hover,
+    .top-buttons a:hover {
+      background-color: #388e3c;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2.2rem;
+      }
+      header p {
+        font-size: 1rem;
+      }
+      .top-buttons {
+        flex-direction: column;
+        align-items: stretch;
+      }
+      .section {
+  opacity: 0;
+  transform: translateY(30px) scale(0.98);
+  transition: all 0.6s ease-out;
+  will-change: opacity, transform;
+}
+
+.section.show {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+      
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>PRAVEEN KRISHNA</h1>
+    <p>Mern Stack Developer</p>
+  </header>
+  <nav>
+    <div class="logo">Praveen krishna</div>
+    <ul>
+      <li><a href="#">About Me</a></li>
+      <li><a href="#">Projects</a></li>
+      <li><a href="#">Blogs</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+    
+   
+
+  <div class="container">
+   
+    <div class="top-buttons">
+      <button id="themeToggle">Toggle Dark/Light Mode</button>
+      
+    </div>
+
+    <section class="section" id="about">
+      <h2>About Me</h2>
+      <p>
+        Experienced Full-Stack Developer specialized in the MERN stack. Passionate about creating scalable web apps and clean, efficient code.
+      </p>
+    </section>
+
+    <section class="section" id="skills">
+      <h2>Skills</h2>
+      <div class="skills" id="skillList"></div>
+    </section>
+
+    <section class="section" id="projects">
+      <h2>Projects</h2>
+      <ul id="projectList"></ul>
+    </section>
+
+    <section class="section" id="education">
+      <h2>Education</h2>
+      <p><strong>Bachelor of Science in Computer Science</strong> — K . S . Rangasamy Collage of Arts and Science , Periyar University, 2025</p>
+    </section>
+
+    <section class="section contact" id="contact">
+      <h2>Contact</h2>
+      <li>Email: <a href="mailto:brooklyn.gilbert@example.com">brooklyn.gilbert@example.com</a></li>
+    <li>Phone: <a href="tel:+1234567890">9384546459</a></li>
+    <li>GitHub: <a href="https://github.com/brooklyngilbert" target="_blank" rel="noopener">github.com/brooklyngilbert</a></li>
+    <li>LinkedIn: <a href="https://linkedin.com/in/brooklyngilbert" target="_blank" rel="noopener">linkedin.com/in/brooklyngilbert</a></li>
+    <li>Location: Coimbatore </li>
+    </section>
+  </div>
+
+  <script>
+    // Dark/Light Mode Toggle
+    const themeToggleBtn = document.getElementById('themeToggle');
+    themeToggleBtn.addEventListener('click', () => {
+      document.body.classList.toggle('light');
+      themeToggleBtn.textContent = document.body.classList.contains('light') 
+        ? 'Switch to Dark Mode' 
+        : 'Switch to Light Mode';
+    });
+    
+
+    // Skills & Projects Data
+    const skills = [
+      "MongoDB", "Express.js", "React.js", "Node.js",
+      "JavaScript (ES6+)", "HTML5", "CSS3 / SCSS", "Git & GitHub",
+      "REST APIs", "JWT Authentication", "Docker", "Redux", "Tailwind CSS"
+    ];
+
+    const projects = [
+      {
+        title: "Project Manager App (MERN)",
+        description: "An intuitive project management tool with task assignments, notifications, and real-time updates."
+      },
+      {
+        title: "Online Marketplace",
+        description: "A scalable MERN e-commerce platform with user authentication, product reviews, and payment gateway integration."
+      },
+      {
+        title: "Dev Portfolio CMS",
+        description: "A content management system for developer portfolios, featuring markdown support and easy deployment."
+      }
+    ];
+
+    // Render Skills
+    const skillListEl = document.getElementById('skillList');
+    skills.forEach(skill => {
+      const skillSpan = document.createElement('span');
+      skillSpan.textContent = skill;
+      skillListEl.appendChild(skillSpan);
+    });
+
+    // Render Projects
+    const projectListEl = document.getElementById('projectList');
+    projects.forEach(({title, description}) => {
+      const li = document.createElement('li');
+      li.innerHTML = `<strong>${title}</strong>: ${description}`;
+      projectListEl.appendChild(li);
+    });
+
+    // Scroll animation for sections
+    const sections = document.querySelectorAll('.section');
+    const revealSections = () => {
+      const triggerPoint = window.innerHeight * 0.85;
+      sections.forEach(section => {
+        const top = section.getBoundingClientRect().top;
+        if (top < triggerPoint) {
+          section.classList.add('show');
+        }
+      });
+    };
+    
+
+    window.addEventListener('scroll', revealSections);
+    window.addEventListener('load', revealSections);
+
+    // Set initial toggle button text
+    themeToggleBtn.textContent = 'Toggle Dark/Light Mode';
+    
+  </script>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio | Praveen krishna</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #e3fdfd;
+      color: #333;
+    }
+
+    /* Navbar */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 50px;
+      background: #fff;
+      position: sticky;
+      top: 0;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .logo {
+      font-size: 22px;
+      font-weight: bold;
+      color: #0c9463;
+      font-family: cursive;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+      margin: 0;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #0c9463;
+    }
+
+    /* Hero Section */
+    .hero {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 60px 100px;
+      min-height: 90vh;
+    }
+
+    .hero-text {
+      max-width: 500px;
+    }
+
+    .hero-text h1 {
+      font-size: 42px;
+      margin: 10px 0;
+    }
+
+    .hero-text h1 span {
+      color: #0c9463;
+    }
+
+    .hero-text p {
+      font-size: 18px;
+      margin: 20px 0;
+    }
+
+    .resume-btn {
+      display: inline-block;
+      padding: 10px 20px;
+      font-size: 16px;
+      color: #333;
+      border: 2px solid #333;
+      background: #fff;
+      text-decoration: none;
+      border-radius: 6px;
+      transition: all 0.3s ease;
+    }
+
+    .resume-btn:hover {
+      background: #0c9463;
+      color: #fff;
+      border-color: #0c9463;
+    }
+
+    /* Hero Image */
+    .hero img {
+      width: 400px;
+      max-width: 100%;
+    }
+  </style>

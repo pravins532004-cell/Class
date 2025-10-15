@@ -1,0 +1,30 @@
+*{
+
+    color: white;
+}
+.parentDiv{
+    /* width: 550px; */
+    height: 550px;
+    background-color: blue;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    gap: 10px;
+    /* flex-direction: column; */
+}
+
+h1{
+    margin: 0px;
+}
+
+                                                                
+.ChildDiv{
+    width:100px ;
+    height: 100px;
+    background-color: red;
+   
+}
+
+
+
+

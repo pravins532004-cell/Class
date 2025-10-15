@@ -1,0 +1,13 @@
+.light{
+  height: 1000px;
+  width: 1000px;
+  background-color: greenyellow;
+  color: black;
+
+}
+.dark{
+  height: 1000px;
+  width: 1000px;
+  background-color: red;
+  color:black;
+}

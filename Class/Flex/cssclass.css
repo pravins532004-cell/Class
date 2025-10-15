@@ -1,0 +1,82 @@
+.body{
+    width:400px;
+    height:600px;
+    background-color:burlywood;
+    margin-left:500px;
+}
+h1{
+    text-align: center;
+}
+h2{
+    text-align: center;
+}
+h3{
+    text-align: center;
+}
+.box{
+    margin-left:20px;
+    width:150px;
+    height:30px;
+    margin:10px;
+}
+.next{
+    width:150px;
+    height:30px;
+    margin:10px;
+    margin-left:30px;
+}
+.none{
+    width:100px;
+    height:30px;
+    margin-left:200px;
+    margin:10px;
+}
+.form{
+    width:100px;
+    height:30px;
+    
+}
+.new{
+    width:100px;
+    height:30px;
+    margin-left:20px;
+}
+.nothing{
+    width:100px;
+    height:30px;
+}
+.female{
+    width:100px;
+    height:30px;
+    border: solid black 2px;
+}
+.male{
+    width:100px;
+    height:30px;
+    border:solid black 2px;
+}
+.others{
+    width:100px;
+    height:30px;
+    border:solid black 2px;
+}
+.more{ 
+    width:400px;
+    height:30px;
+    display:flex;
+    flex-direction: row;
+    justify-content:space-around;
+}
+.hi{
+    width:390px;
+    height: 30px;
+    text-align: center;
+}
+.bye{
+    width:390px;
+    height:30px;
+    text-align: center;
+}
+a{
+    text-decoration: none;
+}
